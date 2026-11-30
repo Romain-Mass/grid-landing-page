@@ -1,0 +1,116 @@
+* {
+	font-family: "Inter";
+	box-sizing: border-box;
+	font-weight: 500;
+}
+
+body {
+	background-color: #2854fe;
+	color: white;
+	margin: 0;
+}
+
+header {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	width: 99%;
+	padding: 10px;
+	border-bottom: 1px solid #4784ff;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+}
+
+.title {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.title > p {
+	width: 75%;
+}
+
+h1 {
+	font-size: 40px;
+	width: 90%;
+}
+
+.head1 {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px;
+}
+
+.boites {
+	border: 1px solid #4784ff;
+	padding: 10px;
+}
+
+.boite1 {
+	grid-area: a;
+}
+
+.boite2 {
+	grid-area: b;
+}
+
+.boite3 {
+	grid-area: c;
+}
+
+.boite4 {
+	border-bottom: 1px solid #4784ff;
+	grid-area: d;
+}
+
+footer {
+	border-top: 1px solid #4784ff;
+	padding: 10px;
+}
+
+@media screen and (min-width: 450px) {
+	.grid {
+		display: grid;
+		grid-template-areas:
+			"a a b b"
+			"a a b b"
+			"c c d d"
+			"c c d d";
+	}
+
+	.title {
+		margin-left: -40px;
+	}
+
+	.title > p {
+		width: 65%;
+	}
+
+	h1 {
+		margin-left: -40px;
+		width: 60%;
+	}
+}
+
+@media screen and (min-width: 720px) {
+	main {
+		display: flex;
+		flex-direction: row;
+	}
+
+	.grid {
+		grid-template-areas:
+			"a a b b"
+			"a a b b"
+			"c c d d"
+			"c c d d";
+	}
+}
